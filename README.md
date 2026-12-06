@@ -1,47 +1,33 @@
-<div align="center">
-
 # Parmeshar Azeez Singh Bawa
 
-### CS student · builder · learning in public
+### Building for the web. Exploring AI. Learning in public.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=building+useful+things+one+commit+at+a+time;AI+%C2%B7+web+%C2%B7+automation+%C2%B7+product" alt="Typing intro" />
+Computer Engineering student at **Thapar Institute of Engineering & Technology · Class of 2030**. I build web experiences, experiment with AI, and work on the product and marketing side of bringing ideas to people.
 
-</div>
+[Portfolio](https://parmeshar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/parmeshar/) · [Play SKYDROP](https://parmesharazeez.github.io/skydrop/)
 
-```text
-parmeshar@github:~$ whoam
+## Selected projects
 
-parmeshar@github:~$ cat /etc/interests
-AI/ML · full-stack web · automation · product building
+| Project | What I’m building | Explore |
+| --- | --- | --- |
+| **SKYDROP** | A 3D browser drone-delivery game built with React and Three.js. Pick up a package, fly through the city, and deliver before time runs out. | [Code](https://github.com/parmesharazeez/skydrop) · [Play](https://parmesharazeez.github.io/skydrop/) |
+| **Portfolio** | My personal website for projects, experiments, and the work behind them, built with Next.js and TypeScript. | [Code](https://github.com/parmesharazeez/parmeshar-portfolio) · [Visit](https://parmeshar.vercel.app/) |
+| **Zyreon** | Building a brand marketing and growth agency, with a TypeScript web platform. | [Code](https://github.com/parmesharazeez/zyreon-platform) |
 
-parmeshar@github:~$ echo $CURRENT_MISSION
-Learn deeply. Build useful things. Ship consistently.
-```
+**Team milestone:** Team Vantage won first place at the Saturnalia TIET vibe coding competition with SKYDROP.
 
-## $ cat ~/now.txt
+## Currently
 
-- 🔭 Building small web products and experimenting with AI-powered tools.
-- 🌱 Learning C, Python, data structures, and the foundations behind good software.
-- ⚡ Currently shipping projects, hackathon ideas, and whatever I can turn from an idea into something real.
+- Building **Zyreon** and **WALLWAVE**, and sharing what I learn along the way.
+- Strengthening my foundations in **C, Python, and data structures**.
+- Exploring **AI tools, automation, and full-stack web development** through practical projects.
 
-## $ ls ./projects
+## Tools I work with
 
-| Project | What it is |
-| --- | --- |
-| [SKYDROP](https://github.com/parmesharazeez/skydrop) | A web project built to learn by shipping. |
-| [Campus Signal](https://github.com/parmesharazeez/campus-signal) | A project exploring useful campus-focused ideas. |
-| Next build | An AI or automation tool that saves someone time. |
+**Web:** JavaScript · TypeScript · React · Next.js · Three.js
 
-## $ stack --current
+**Learning:** C · Python · APIs · AI/ML fundamentals
 
-```text
-languages:  C · Python · JavaScript · TypeScript
-building:   React · Next.js · FastAPI
-learning:   AI/ML · APIs · systems thinking
-```
+## Let’s build
 
-<div align="center">
-
-*Make something you would be proud to put your name on.*
-
-</div>
+Interested in a web project, a hackathon, or a collaboration across tech and marketing? [Find me on LinkedIn](https://www.linkedin.com/in/parmeshar/).
