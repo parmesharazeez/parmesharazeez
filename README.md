@@ -2,7 +2,7 @@
 
 ### Building for the web. Exploring AI. Learning in public.
 
-Computer Engineering student at **Thapar Institute of Engineering & Technology · Class of 2030**. I build web experiences, experiment with AI, and work on the product and marketing side of bringing ideas to people.
+Computer Engineering student at **Thapar Institute of Engineering & Technology · Class of 2030**. I build web experiences, explore AI tools, and learn by shipping projects, competing in hackathons, and collaborating with other builders.
 
 [Portfolio](https://parmeshar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/parmeshar/) · [Play SKYDROP](https://parmesharazeez.github.io/skydrop/)
 
@@ -13,6 +13,8 @@ Computer Engineering student at **Thapar Institute of Engineering & Technology �
 | **SKYDROP** | A 3D browser drone-delivery game built with React and Three.js. Pick up a package, fly through the city, and deliver before time runs out. | [Code](https://github.com/parmesharazeez/skydrop) · [Play](https://parmesharazeez.github.io/skydrop/) |
 | **Portfolio** | My personal website for projects, experiments, and the work behind them, built with Next.js and TypeScript. | [Code](https://github.com/parmesharazeez/parmeshar-portfolio) · [Visit](https://parmeshar.vercel.app/) |
 | **Zyreon** | Building a brand marketing and growth agency, with a TypeScript web platform. | [Code](https://github.com/parmesharazeez/zyreon-platform) |
+| **WALLWAVE** | Architectural streetwear wall flags with switchable studio themes, kinetic motion and WhatsApp checkout. | [Code](https://github.com/parmesharazeez/wall-wave) · [Visit](https://wall-wave.vercel.app) |
+| **DEEPAQ** | Atmospheric intelligence platform for PM2.5 monitoring and 1-hour-ahead machine-learning prediction. | [Code](https://github.com/parmesharazeez/deepaq) |
 
 **Team milestone:** Team Vantage won first place at the Saturnalia TIET vibe coding competition with SKYDROP.
 
