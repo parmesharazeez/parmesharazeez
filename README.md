@@ -1,8 +1,8 @@
 # Parmeshar Azeez Singh Bawa
 
-### Building for the web. Exploring AI. Learning in public.
+### Building web experiences. Exploring AI. Learning in public.
 
-Computer Engineering student at **Thapar Institute of Engineering & Technology · Class of 2030**. I build web experiences, explore AI tools, and learn by shipping projects, competing in hackathons, and collaborating with other builders.
+I build interactive web products at the overlap of software, design, marketing and AI — and ship them in the open.
 
 [Portfolio](https://parmeshar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/parmeshar-azeez-singh-bawa-4b2ba1204) · [Play SKYDROP](https://parmesharazeez.github.io/skydrop/)
 
@@ -17,20 +17,18 @@ Computer Engineering student at **Thapar Institute of Engineering & Technology �
 | **Verdant** | An interactive field guide to the green tree python — its gaze follows your cursor and scrolling moves it through the leaves. | [Code](https://github.com/parmesharazeez/UI-UX) · [Visit](https://parmesharazeez.github.io/UI-UX/verdant/) |
 | **DEEPAQ** | Atmospheric intelligence platform for PM2.5 monitoring and 1-hour-ahead machine-learning prediction. | [Code](https://github.com/parmesharazeez/deepaq) |
 
-**Team milestone:** Team Vantage won first place at the Saturnalia TIET vibe coding competition with SKYDROP.
-
 ## Currently
 
-- Building **Zyreon** and **WALLWAVE**, and sharing what I learn along the way.
-- Strengthening my foundations in **C, Python, and data structures**.
-- Exploring **AI tools, automation, and full-stack web development** through practical projects.
+- Building **Zyreon** — a brand marketing and growth agency — and **WALLWAVE**.
+- Strengthening foundations in **Python, C and data structures**.
+- Exploring **AI tools and full-stack web development** through practical projects.
 
 ## Tools I work with
 
 **Web:** JavaScript · TypeScript · React · Next.js · Three.js
 
-**Learning:** C · Python · APIs · AI/ML fundamentals
+**Learning:** Python · C · APIs · AI/ML fundamentals
 
-## Let’s build
+## Let's build
 
 Interested in a web project, a hackathon, or a collaboration across tech and marketing? [Find me on LinkedIn](https://www.linkedin.com/in/parmeshar-azeez-singh-bawa-4b2ba1204).
