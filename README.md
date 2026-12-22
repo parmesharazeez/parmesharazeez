@@ -12,7 +12,7 @@ I build interactive web products at the overlap of software, design, marketing a
 | --- | --- | --- |
 | **SKYDROP** | A 3D browser drone-delivery game built with React and Three.js. Pick up a package, fly through the city, and deliver before time runs out. | [Code](https://github.com/parmesharazeez/skydrop) · [Play](https://parmesharazeez.github.io/skydrop/) |
 | **Portfolio** | My personal website for projects, experiments, and the work behind them, built with Next.js and TypeScript. | [Code](https://github.com/parmesharazeez/parmeshar-portfolio) · [Visit](https://parmeshar.vercel.app/) |
-| **Zyreon** | Building a brand marketing and growth agency, with a TypeScript web platform. | [Code](https://github.com/parmesharazeez/zyreon-platform) |
+| **Zyreon** | Building a brand marketing and growth agency, with a TypeScript web platform. | [Code](https://github.com/parmesharazeez/zyreon-platform) · [Visit](https://zyreon-platform.vercel.app/) |
 | **WALLWAVE** | Architectural streetwear wall flags with switchable studio themes, kinetic motion and WhatsApp checkout. | [Code](https://github.com/parmesharazeez/wall-wave) · [Visit](https://wall-wave.vercel.app) |
 | **Verdant** | An interactive field guide to the green tree python — its gaze follows your cursor and scrolling moves it through the leaves. | [Code](https://github.com/parmesharazeez/UI-UX) · [Visit](https://parmesharazeez.github.io/UI-UX/verdant/) |
 | **DEEPAQ** | Atmospheric intelligence platform for PM2.5 monitoring and 1-hour-ahead machine-learning prediction. | [Code](https://github.com/parmesharazeez/deepaq) |
