@@ -1,6 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="name description">
   <title id="name">Parmeshar — Creative developer and founder of Zyreon</title>
   <desc id="description">A sequence of overlapping blue, lilac and apricot rings traces a wave beside my name.</desc>
+  <style>
+    /* The base artwork is also the reduced-motion and still-image version. */
+    .echo { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .ring {
+        animation: drift 8s ease-in-out var(--phase) infinite,
+                   trace 1.15s cubic-bezier(.2,.68,.23,1) var(--entry) backwards;
+      }
+      .word { animation: rise .86s cubic-bezier(.15,.9,.2,1) both }
+      .blue { animation: echo .88s ease-out both; --shift: -44px }
+      .orange { animation: echo .88s ease-out both; --shift: 44px }
+      .role { animation: rise .82s cubic-bezier(.15,.9,.2,1) .22s both }
+      .period { animation: drop 1s .28s cubic-bezier(.3,.8,.32,1) backwards }
+      .glow { animation: breathe 8s ease-in-out infinite }
+    }
+
+    @keyframes drift {
+      0%, 100% { transform: translate(-12px,-46px) rotate(calc(var(--a) - 28deg)) scale(1.19,.91) }
+      50% { transform: translate(12px,46px) rotate(calc(var(--a) + 28deg)) scale(.81,1.09) }
+    }
+    @keyframes trace {
+      from { stroke-dasharray: 900; stroke-dashoffset: 900; opacity: 0 }
+      to { stroke-dasharray: 900; stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes rise {
+      from { transform: translateY(106px); opacity: 0 }
+      to { transform: translateY(0); opacity: 1 }
+    }
+    @keyframes echo {
+      0% { opacity: 0; transform: translate(var(--shift),68px) }
+      30% { opacity: .6 }
+      85%, 100% { opacity: 0; transform: translate(0,0) }
+    }
+    @keyframes drop {
+      0% { transform: translateY(-156px) rotate(-110deg); opacity: 0 }
+      55% { transform: translateY(0) rotate(0); opacity: 1 }
+      76% { transform: translateY(-16px) rotate(16deg) }
+      100% { transform: translateY(0) rotate(0) }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: .5; transform: translate(-35px,35px) }
+      50% { opacity: 1; transform: translate(55px,-20px) }
+    }
+  </style>
   <defs>
     <linearGradient id="paper" x2="1" y2="0.35">
       <stop stop-color="#0d1323"/>
@@ -13,68 +57,139 @@
       <rect width="1200" height="280" rx="18"/>
     </clipPath>
     <ellipse id="orbit" rx="91" ry="180"/>
+    <radialGradient id="halo">
+      <stop stop-color="#555cff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#555cff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="name-window"><rect x="0" y="35" width="635" height="126"/></clipPath>
+    <clipPath id="role-window"><rect x="0" y="171" width="635" height="67"/></clipPath>
+    <text id="wordmark" x="53" y="148" font-size="110" textLength="514"
+          lengthAdjust="spacingAndGlyphs" font-weight="700" letter-spacing="-5">Parmeshar</text>
   </defs>
 
-  <g clip-path="url(#frame)">
+  <g clip-path="url(#frame)" font-family="Arial, Helvetica, Liberation Sans, sans-serif">
     <rect width="1200" height="280" fill="url(#paper)"/>
+    <circle class="glow" cx="943" cy="140" r="322" fill="url(#halo)"/>
     <rect x="626" width="574" height="280" fill="url(#dots)"/>
+
+    <!-- Each ring has a fixed anchor. The staggered phase makes the wave travel. -->
     <g fill="none" stroke-width="1.8">
-      <use xlink:href="#orbit" stroke="#3a68ff" transform="translate(799 198) rotate(-56)"/>
-      <use xlink:href="#orbit" stroke="#3d6dff" transform="translate(806 199) rotate(-54)"/>
-      <use xlink:href="#orbit" stroke="#4172ff" transform="translate(813 200) rotate(-51)"/>
-      <use xlink:href="#orbit" stroke="#4477ff" transform="translate(820 201) rotate(-49)"/>
-      <use xlink:href="#orbit" stroke="#477cff" transform="translate(826 201) rotate(-46)"/>
-      <use xlink:href="#orbit" stroke="#4b81ff" transform="translate(833 202) rotate(-44)"/>
-      <use xlink:href="#orbit" stroke="#4e86ff" transform="translate(840 202) rotate(-41)"/>
-      <use xlink:href="#orbit" stroke="#518bff" transform="translate(847 202) rotate(-39)"/>
-      <use xlink:href="#orbit" stroke="#5590ff" transform="translate(854 202) rotate(-37)"/>
-      <use xlink:href="#orbit" stroke="#5896ff" transform="translate(861 201) rotate(-34)"/>
-      <use xlink:href="#orbit" stroke="#5c9bff" transform="translate(868 200) rotate(-32)"/>
-      <use xlink:href="#orbit" stroke="#5fa0ff" transform="translate(874 199) rotate(-29)"/>
-      <use xlink:href="#orbit" stroke="#62a5ff" transform="translate(881 197) rotate(-27)"/>
-      <use xlink:href="#orbit" stroke="#66aaff" transform="translate(888 195) rotate(-24)"/>
-      <use xlink:href="#orbit" stroke="#69afff" transform="translate(895 193) rotate(-22)"/>
-      <use xlink:href="#orbit" stroke="#6cb4ff" transform="translate(902 190) rotate(-20)"/>
-      <use xlink:href="#orbit" stroke="#70b9ff" transform="translate(909 187) rotate(-17)"/>
-      <use xlink:href="#orbit" stroke="#73beff" transform="translate(916 183) rotate(-15)"/>
-      <use xlink:href="#orbit" stroke="#78bdff" transform="translate(923 179) rotate(-12)"/>
-      <use xlink:href="#orbit" stroke="#7dbbff" transform="translate(929 175) rotate(-10)"/>
-      <use xlink:href="#orbit" stroke="#82baff" transform="translate(936 171) rotate(-7)"/>
-      <use xlink:href="#orbit" stroke="#87b8ff" transform="translate(943 166) rotate(-5)"/>
-      <use xlink:href="#orbit" stroke="#8cb7ff" transform="translate(950 161) rotate(-3)"/>
-      <use xlink:href="#orbit" stroke="#91b5ff" transform="translate(957 156) rotate(0)"/>
-      <use xlink:href="#orbit" stroke="#96b4ff" transform="translate(964 151) rotate(2)"/>
-      <use xlink:href="#orbit" stroke="#9bb2ff" transform="translate(971 146) rotate(5)"/>
-      <use xlink:href="#orbit" stroke="#9fb1ff" transform="translate(977 140) rotate(7)"/>
-      <use xlink:href="#orbit" stroke="#a4afff" transform="translate(984 135) rotate(10)"/>
-      <use xlink:href="#orbit" stroke="#a9aeff" transform="translate(991 130) rotate(12)"/>
-      <use xlink:href="#orbit" stroke="#aeacff" transform="translate(998 125) rotate(15)"/>
-      <use xlink:href="#orbit" stroke="#b3abff" transform="translate(1005 120) rotate(17)"/>
-      <use xlink:href="#orbit" stroke="#b8a9ff" transform="translate(1012 115) rotate(19)"/>
-      <use xlink:href="#orbit" stroke="#bda8ff" transform="translate(1019 111) rotate(22)"/>
-      <use xlink:href="#orbit" stroke="#c2a6ff" transform="translate(1025 107) rotate(24)"/>
-      <use xlink:href="#orbit" stroke="#c7a5ff" transform="translate(1032 103) rotate(27)"/>
-      <use xlink:href="#orbit" stroke="#caa3f4" transform="translate(1039 99) rotate(29)"/>
-      <use xlink:href="#orbit" stroke="#cea2ea" transform="translate(1046 96) rotate(32)"/>
-      <use xlink:href="#orbit" stroke="#d1a0df" transform="translate(1053 93) rotate(34)"/>
-      <use xlink:href="#orbit" stroke="#d49fd4" transform="translate(1060 91) rotate(36)"/>
-      <use xlink:href="#orbit" stroke="#d79dca" transform="translate(1067 89) rotate(39)"/>
-      <use xlink:href="#orbit" stroke="#db9cbf" transform="translate(1074 87) rotate(41)"/>
-      <use xlink:href="#orbit" stroke="#de9ab4" transform="translate(1080 86) rotate(44)"/>
-      <use xlink:href="#orbit" stroke="#e199aa" transform="translate(1087 85) rotate(46)"/>
-      <use xlink:href="#orbit" stroke="#e5979f" transform="translate(1094 84) rotate(49)"/>
-      <use xlink:href="#orbit" stroke="#e89695" transform="translate(1101 84) rotate(51)"/>
-      <use xlink:href="#orbit" stroke="#eb948a" transform="translate(1108 84) rotate(53)"/>
-      <use xlink:href="#orbit" stroke="#ef937f" transform="translate(1115 84) rotate(56)"/>
-      <use xlink:href="#orbit" stroke="#f29175" transform="translate(1122 85) rotate(58)"/>
-      <use xlink:href="#orbit" stroke="#f5906a" transform="translate(1128 85) rotate(61)"/>
-      <use xlink:href="#orbit" stroke="#f88e5f" transform="translate(1135 86) rotate(63)"/>
-      <use xlink:href="#orbit" stroke="#fc8d55" transform="translate(1142 87) rotate(66)"/>
-      <use xlink:href="#orbit" stroke="#ff8b4a" transform="translate(1149 88) rotate(68)"/>
+      <g transform="translate(836 188)"><use xlink:href="#orbit" class="ring" stroke="#3a68ff" transform="rotate(-56)"
+        style="--a:-56deg;--phase:-8.000s;--entry:0ms"/></g>
+      <g transform="translate(843 189)"><use xlink:href="#orbit" class="ring" stroke="#3d6dff" transform="rotate(-54)"
+        style="--a:-54deg;--phase:-7.893s;--entry:13ms"/></g>
+      <g transform="translate(849 190)"><use xlink:href="#orbit" class="ring" stroke="#4172ff" transform="rotate(-51)"
+        style="--a:-51deg;--phase:-7.787s;--entry:26ms"/></g>
+      <g transform="translate(856 191)"><use xlink:href="#orbit" class="ring" stroke="#4477ff" transform="rotate(-49)"
+        style="--a:-49deg;--phase:-7.680s;--entry:39ms"/></g>
+      <g transform="translate(863 192)"><use xlink:href="#orbit" class="ring" stroke="#477cff" transform="rotate(-46)"
+        style="--a:-46deg;--phase:-7.573s;--entry:52ms"/></g>
+      <g transform="translate(870 192)"><use xlink:href="#orbit" class="ring" stroke="#4b81ff" transform="rotate(-44)"
+        style="--a:-44deg;--phase:-7.467s;--entry:65ms"/></g>
+      <g transform="translate(876 193)"><use xlink:href="#orbit" class="ring" stroke="#4e86ff" transform="rotate(-41)"
+        style="--a:-41deg;--phase:-7.360s;--entry:78ms"/></g>
+      <g transform="translate(883 193)"><use xlink:href="#orbit" class="ring" stroke="#518bff" transform="rotate(-39)"
+        style="--a:-39deg;--phase:-7.253s;--entry:91ms"/></g>
+      <g transform="translate(890 193)"><use xlink:href="#orbit" class="ring" stroke="#5590ff" transform="rotate(-37)"
+        style="--a:-37deg;--phase:-7.147s;--entry:104ms"/></g>
+      <g transform="translate(896 193)"><use xlink:href="#orbit" class="ring" stroke="#5896ff" transform="rotate(-34)"
+        style="--a:-34deg;--phase:-7.040s;--entry:117ms"/></g>
+      <g transform="translate(903 192)"><use xlink:href="#orbit" class="ring" stroke="#5c9bff" transform="rotate(-32)"
+        style="--a:-32deg;--phase:-6.933s;--entry:130ms"/></g>
+      <g transform="translate(910 191)"><use xlink:href="#orbit" class="ring" stroke="#5fa0ff" transform="rotate(-29)"
+        style="--a:-29deg;--phase:-6.827s;--entry:143ms"/></g>
+      <g transform="translate(916 189)"><use xlink:href="#orbit" class="ring" stroke="#62a5ff" transform="rotate(-27)"
+        style="--a:-27deg;--phase:-6.720s;--entry:156ms"/></g>
+      <g transform="translate(923 188)"><use xlink:href="#orbit" class="ring" stroke="#66aaff" transform="rotate(-24)"
+        style="--a:-24deg;--phase:-6.613s;--entry:169ms"/></g>
+      <g transform="translate(930 185)"><use xlink:href="#orbit" class="ring" stroke="#69afff" transform="rotate(-22)"
+        style="--a:-22deg;--phase:-6.507s;--entry:182ms"/></g>
+      <g transform="translate(937 183)"><use xlink:href="#orbit" class="ring" stroke="#6cb4ff" transform="rotate(-20)"
+        style="--a:-20deg;--phase:-6.400s;--entry:195ms"/></g>
+      <g transform="translate(943 180)"><use xlink:href="#orbit" class="ring" stroke="#70b9ff" transform="rotate(-17)"
+        style="--a:-17deg;--phase:-6.293s;--entry:208ms"/></g>
+      <g transform="translate(950 177)"><use xlink:href="#orbit" class="ring" stroke="#73beff" transform="rotate(-15)"
+        style="--a:-15deg;--phase:-6.187s;--entry:221ms"/></g>
+      <g transform="translate(957 173)"><use xlink:href="#orbit" class="ring" stroke="#78bdff" transform="rotate(-12)"
+        style="--a:-12deg;--phase:-6.080s;--entry:234ms"/></g>
+      <g transform="translate(963 169)"><use xlink:href="#orbit" class="ring" stroke="#7dbbff" transform="rotate(-10)"
+        style="--a:-10deg;--phase:-5.973s;--entry:247ms"/></g>
+      <g transform="translate(970 165)"><use xlink:href="#orbit" class="ring" stroke="#82baff" transform="rotate(-7)"
+        style="--a:-7deg;--phase:-5.867s;--entry:260ms"/></g>
+      <g transform="translate(977 161)"><use xlink:href="#orbit" class="ring" stroke="#87b8ff" transform="rotate(-5)"
+        style="--a:-5deg;--phase:-5.760s;--entry:273ms"/></g>
+      <g transform="translate(984 157)"><use xlink:href="#orbit" class="ring" stroke="#8cb7ff" transform="rotate(-3)"
+        style="--a:-3deg;--phase:-5.653s;--entry:286ms"/></g>
+      <g transform="translate(990 152)"><use xlink:href="#orbit" class="ring" stroke="#91b5ff" transform="rotate(0)"
+        style="--a:0deg;--phase:-5.547s;--entry:299ms"/></g>
+      <g transform="translate(997 147)"><use xlink:href="#orbit" class="ring" stroke="#96b4ff" transform="rotate(2)"
+        style="--a:2deg;--phase:-5.440s;--entry:312ms"/></g>
+      <g transform="translate(1004 142)"><use xlink:href="#orbit" class="ring" stroke="#9bb2ff" transform="rotate(5)"
+        style="--a:5deg;--phase:-5.333s;--entry:325ms"/></g>
+      <g transform="translate(1010 138)"><use xlink:href="#orbit" class="ring" stroke="#9fb1ff" transform="rotate(7)"
+        style="--a:7deg;--phase:-5.227s;--entry:338ms"/></g>
+      <g transform="translate(1017 133)"><use xlink:href="#orbit" class="ring" stroke="#a4afff" transform="rotate(10)"
+        style="--a:10deg;--phase:-5.120s;--entry:351ms"/></g>
+      <g transform="translate(1024 128)"><use xlink:href="#orbit" class="ring" stroke="#a9aeff" transform="rotate(12)"
+        style="--a:12deg;--phase:-5.013s;--entry:364ms"/></g>
+      <g transform="translate(1030 123)"><use xlink:href="#orbit" class="ring" stroke="#aeacff" transform="rotate(15)"
+        style="--a:15deg;--phase:-4.907s;--entry:377ms"/></g>
+      <g transform="translate(1037 119)"><use xlink:href="#orbit" class="ring" stroke="#b3abff" transform="rotate(17)"
+        style="--a:17deg;--phase:-4.800s;--entry:390ms"/></g>
+      <g transform="translate(1044 115)"><use xlink:href="#orbit" class="ring" stroke="#b8a9ff" transform="rotate(19)"
+        style="--a:19deg;--phase:-4.693s;--entry:403ms"/></g>
+      <g transform="translate(1051 111)"><use xlink:href="#orbit" class="ring" stroke="#bda8ff" transform="rotate(22)"
+        style="--a:22deg;--phase:-4.587s;--entry:416ms"/></g>
+      <g transform="translate(1057 107)"><use xlink:href="#orbit" class="ring" stroke="#c2a6ff" transform="rotate(24)"
+        style="--a:24deg;--phase:-4.480s;--entry:429ms"/></g>
+      <g transform="translate(1064 103)"><use xlink:href="#orbit" class="ring" stroke="#c7a5ff" transform="rotate(27)"
+        style="--a:27deg;--phase:-4.373s;--entry:442ms"/></g>
+      <g transform="translate(1071 100)"><use xlink:href="#orbit" class="ring" stroke="#caa3f4" transform="rotate(29)"
+        style="--a:29deg;--phase:-4.267s;--entry:455ms"/></g>
+      <g transform="translate(1077 97)"><use xlink:href="#orbit" class="ring" stroke="#cea2ea" transform="rotate(32)"
+        style="--a:32deg;--phase:-4.160s;--entry:468ms"/></g>
+      <g transform="translate(1084 95)"><use xlink:href="#orbit" class="ring" stroke="#d1a0df" transform="rotate(34)"
+        style="--a:34deg;--phase:-4.053s;--entry:481ms"/></g>
+      <g transform="translate(1091 92)"><use xlink:href="#orbit" class="ring" stroke="#d49fd4" transform="rotate(36)"
+        style="--a:36deg;--phase:-3.947s;--entry:494ms"/></g>
+      <g transform="translate(1098 91)"><use xlink:href="#orbit" class="ring" stroke="#d79dca" transform="rotate(39)"
+        style="--a:39deg;--phase:-3.840s;--entry:507ms"/></g>
+      <g transform="translate(1104 89)"><use xlink:href="#orbit" class="ring" stroke="#db9cbf" transform="rotate(41)"
+        style="--a:41deg;--phase:-3.733s;--entry:520ms"/></g>
+      <g transform="translate(1111 88)"><use xlink:href="#orbit" class="ring" stroke="#de9ab4" transform="rotate(44)"
+        style="--a:44deg;--phase:-3.627s;--entry:533ms"/></g>
+      <g transform="translate(1118 87)"><use xlink:href="#orbit" class="ring" stroke="#e199aa" transform="rotate(46)"
+        style="--a:46deg;--phase:-3.520s;--entry:546ms"/></g>
+      <g transform="translate(1124 87)"><use xlink:href="#orbit" class="ring" stroke="#e5979f" transform="rotate(49)"
+        style="--a:49deg;--phase:-3.413s;--entry:559ms"/></g>
+      <g transform="translate(1131 87)"><use xlink:href="#orbit" class="ring" stroke="#e89695" transform="rotate(51)"
+        style="--a:51deg;--phase:-3.307s;--entry:572ms"/></g>
+      <g transform="translate(1138 87)"><use xlink:href="#orbit" class="ring" stroke="#eb948a" transform="rotate(53)"
+        style="--a:53deg;--phase:-3.200s;--entry:585ms"/></g>
+      <g transform="translate(1144 88)"><use xlink:href="#orbit" class="ring" stroke="#ef937f" transform="rotate(56)"
+        style="--a:56deg;--phase:-3.093s;--entry:598ms"/></g>
+      <g transform="translate(1151 88)"><use xlink:href="#orbit" class="ring" stroke="#f29175" transform="rotate(58)"
+        style="--a:58deg;--phase:-2.987s;--entry:611ms"/></g>
+      <g transform="translate(1158 89)"><use xlink:href="#orbit" class="ring" stroke="#f5906a" transform="rotate(61)"
+        style="--a:61deg;--phase:-2.880s;--entry:624ms"/></g>
+      <g transform="translate(1165 90)"><use xlink:href="#orbit" class="ring" stroke="#f88e5f" transform="rotate(63)"
+        style="--a:63deg;--phase:-2.773s;--entry:637ms"/></g>
+      <g transform="translate(1171 91)"><use xlink:href="#orbit" class="ring" stroke="#fc8d55" transform="rotate(66)"
+        style="--a:66deg;--phase:-2.667s;--entry:650ms"/></g>
+      <g transform="translate(1178 92)"><use xlink:href="#orbit" class="ring" stroke="#ff8b4a" transform="rotate(68)"
+        style="--a:68deg;--phase:-2.560s;--entry:663ms"/></g>
     </g>
-    <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
-      <text x="53" y="148" font-size="110" textLength="542" lengthAdjust="spacingAndGlyphs" font-weight="700" letter-spacing="-5" fill="#f8f8f6">Parmeshar<tspan fill="#ff985e">.</tspan></text>
-      <text x="60" y="212" font-size="32" textLength="552" lengthAdjust="spacingAndGlyphs" fill="#d6dff7">Creative developer <tspan fill="#8096cb"> / </tspan> Founder of Zyreon</text>
+
+    <g clip-path="url(#name-window)">
+      <use xlink:href="#wordmark" class="echo blue" fill="#459bff"/>
+      <use xlink:href="#wordmark" class="echo orange" fill="#ff985e"/>
+      <use xlink:href="#wordmark" class="word" fill="#f8f8f6"/>
+    </g>
+    <g transform="translate(586 140)">
+      <rect class="period" x="-8" y="-8" width="16" height="16" fill="#ff985e"/>
+    </g>
+    <g clip-path="url(#role-window)">
+      <text class="role" x="60" y="212" font-size="32" textLength="552" lengthAdjust="spacingAndGlyphs" fill="#d6dff7">Creative developer <tspan fill="#8096cb"> / </tspan> Founder of Zyreon</text>
     </g>
   </g>
 </svg>
