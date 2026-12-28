@@ -135,10 +135,21 @@
         </g>
       </g>
     </g>
-    <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
-      <path fill="#ff985e" d="M55 40l22 12 -22 12Z"/>
-      <text x="92" y="60" font-size="22" textLength="265" lengthAdjust="spacingAndGlyphs" letter-spacing="3" font-weight="700" fill="#ffd3ad">PLAY IN BROWSER</text>
-      <text x="46" y="149" font-size="84" textLength="416" lengthAdjust="spacingAndGlyphs" font-style="italic" font-weight="900" letter-spacing="-5" fill="#f8fafc">SKYDROP</text>
+    <g font-family="Courier New, monospace" fill="#ff6b36">
+      <path fill="#ff8746" d="M64 33l19 11 -19 11Z"/>
+      <text x="96" y="51" font-size="21" textLength="243" lengthAdjust="spacingAndGlyphs" letter-spacing="3" font-weight="700" fill="#ffd3ad">PLAY IN BROWSER</text>
+      <g id="sky-title" fill-rule="evenodd" transform="translate(69 74) skewX(-13) scale(0.8262 0.95)">
+      <path transform="translate(0)" d="M0 66H24V75Q24 83 30 83T36 76Q36 68 27 61L14 51Q0 40 0 25Q0 -1 30 -1Q59 -1 59 24V32H36V24Q36 17 30 17T24 24Q24 30 33 37L47 48Q60 58 60 75Q60 101 30 101Q0 101 0 75Z"/>
+      <path transform="translate(64)" d="M0 0H25V42L40 0H66L45 48L66 100H39L25 56V100H0Z"/>
+      <path transform="translate(134)" d="M0 0H26L32 36H33L40 0H64L44 63V100H20V63Z"/>
+      <path transform="translate(202)" d="M0 100V0H32Q63 0 63 28V72Q63 100 32 100ZM25 19V81H30Q38 81 38 72V28Q38 19 30 19Z"/>
+      <path transform="translate(269)" d="M0 0H31Q62 0 62 25V35Q62 49 49 54Q62 57 62 73V90L64 100H39Q37 96 37 88V72Q37 64 29 64H25V100H0ZM25 19V46H30Q37 46 37 38V27Q37 19 30 19Z"/>
+      <path transform="translate(337)" d="M0 28Q0 -1 32 -1T64 28V72Q64 101 32 101T0 72ZM25 26V74Q25 82 32 82T39 74V26Q39 18 32 18T25 26Z"/>
+      <path transform="translate(405)" d="M0 0H31Q61 0 61 26V39Q61 66 32 66H25V100H0ZM25 19V47H29Q37 47 37 38V28Q37 19 29 19Z"/>
+    </g>
+      <use xlink:href="#sky-title" transform="translate(3 -5)" fill="#9fcaff"/>
+      <use xlink:href="#sky-title" transform="translate(5 -9)" fill="#fff3df"/>
     </g>
   </g>
 </svg>
+
