@@ -14,9 +14,11 @@
       .orange { animation: echo .88s ease-out both; --shift: 44px }
       .role { animation: rise .82s cubic-bezier(.15,.9,.2,1) .22s both }
       .period { animation: drop 1s .28s cubic-bezier(.3,.8,.32,1) backwards }
+      .burst { animation: turn 16s linear infinite }
       .glow { animation: breathe 8s ease-in-out infinite }
     }
 
+    @keyframes turn { to { transform: rotate(360deg) } }
     @keyframes drift {
       0%, 100% { transform: translate(-12px,-46px) rotate(calc(var(--a) - 28deg)) scale(1.19,.91) }
       50% { transform: translate(12px,46px) rotate(calc(var(--a) + 28deg)) scale(.81,1.09) }
@@ -61,10 +63,19 @@
       <stop stop-color="#555cff" stop-opacity=".26"/>
       <stop offset="1" stop-color="#555cff" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="name-window"><rect x="0" y="35" width="635" height="126"/></clipPath>
-    <clipPath id="role-window"><rect x="0" y="171" width="635" height="67"/></clipPath>
-    <text id="wordmark" x="53" y="148" font-size="110" textLength="514"
-          lengthAdjust="spacingAndGlyphs" font-weight="700" letter-spacing="-5">Parmeshar</text>
+    <clipPath id="name-window"><rect x="0" y="26" width="642" height="151"/></clipPath>
+    <clipPath id="role-window"><rect x="0" y="185" width="635" height="62"/></clipPath>
+    <g id="wordmark" fill-rule="evenodd" transform="translate(59 51) skewX(-6) scale(0.8238 1.2)">
+      <path transform="translate(0)" d="M0 0H31Q61 0 61 26V39Q61 66 32 66H25V100H0ZM25 19V47H29Q37 47 37 38V28Q37 19 29 19Z"/>
+      <path transform="translate(65)" d="M0 100 14 0H52L66 100H41L39 82H26L24 100ZM28 64H37L33 19H32Z"/>
+      <path transform="translate(135)" d="M0 0H31Q62 0 62 25V35Q62 49 49 54Q62 57 62 73V90L64 100H39Q37 96 37 88V72Q37 64 29 64H25V100H0ZM25 19V46H30Q37 46 37 38V27Q37 19 30 19Z"/>
+      <path transform="translate(203)" d="M0 0H35L42 56H43L51 0H85V100H63V38H62L52 100H33L23 38H22V100H0Z"/>
+      <path transform="translate(292)" d="M0 0H51V20H25V39H48V59H25V80H51V100H0Z"/>
+      <path transform="translate(347)" d="M0 66H24V75Q24 83 30 83T36 76Q36 68 27 61L14 51Q0 40 0 25Q0 -1 30 -1Q59 -1 59 24V32H36V24Q36 17 30 17T24 24Q24 30 33 37L47 48Q60 58 60 75Q60 101 30 101Q0 101 0 75Z"/>
+      <path transform="translate(411)" d="M0 0H25V39H39V0H64V100H39V61H25V100H0Z"/>
+      <path transform="translate(479)" d="M0 100 14 0H52L66 100H41L39 82H26L24 100ZM28 64H37L33 19H32Z"/>
+      <path transform="translate(549)" d="M0 0H31Q62 0 62 25V35Q62 49 49 54Q62 57 62 73V90L64 100H39Q37 96 37 88V72Q37 64 29 64H25V100H0ZM25 19V46H30Q37 46 37 38V27Q37 19 30 19Z"/>
+    </g>
   </defs>
 
   <g clip-path="url(#frame)" font-family="Arial, Helvetica, Liberation Sans, sans-serif">
@@ -182,14 +193,14 @@
 
     <g clip-path="url(#name-window)">
       <use xlink:href="#wordmark" class="echo blue" fill="#459bff"/>
-      <use xlink:href="#wordmark" class="echo orange" fill="#ff985e"/>
-      <use xlink:href="#wordmark" class="word" fill="#f8f8f6"/>
+      <use xlink:href="#wordmark" class="echo orange" fill="#ff763c"/>
+      <use xlink:href="#wordmark" class="word" fill="#fff3df"/>
     </g>
-    <g transform="translate(586 140)">
-      <rect class="period" x="-8" y="-8" width="16" height="16" fill="#ff985e"/>
+    <g transform="translate(610 81)">
+      <g class="period"><path class="burst" d="M36 0L14 4L31 18L11 11L18 31L4 14L0 36L-4 14L-18 31L-11 11L-31 18L-14 4L-36 0L-14 -4L-31 -18L-11 -11L-18 -31L-4 -14L0 -36L4 -14L18 -31L11 -11L31 -18L14 -4Z" fill="#ff763c"/></g>
     </g>
     <g clip-path="url(#role-window)">
-      <text class="role" x="60" y="212" font-size="32" textLength="552" lengthAdjust="spacingAndGlyphs" fill="#d6dff7">Creative developer <tspan fill="#8096cb"> / </tspan> Founder of Zyreon</text>
+      <text class="role" x="50" y="222" font-family="Courier New, monospace" font-size="23" font-weight="bold" textLength="553" lengthAdjust="spacingAndGlyphs" fill="#e1e6ff">CREATIVE DEVELOPER <tspan fill="#ff8043">//</tspan> FOUNDER OF ZYREON</text>
     </g>
   </g>
 </svg>
