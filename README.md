@@ -1,4 +1,4 @@
-![Parmeshar Azeez Singh Bawa — Creative developer and founder of Zyreon](./profile-header.svg)
+![Parmeshar Azeez Singh Bawa — Creative developer and founder of Zyreon](./profile-header.svg?v=2)
 
 I study computer science in India and build interactive websites, games and graphics tools. I started [Zyreon](https://zyreon-platform.vercel.app/) to help founders turn conversations about their work into stories they can share online.
 
@@ -10,9 +10,11 @@ I study computer science in India and build interactive websites, games and grap
 
 Pinch and drag to open a window into the past on a live webcam feed. A [ring buffer on the GPU](https://github.com/parmesharazeez/afterimage/blob/main/src/engine/HistoryBuffer.ts) holds the last few seconds of video, and hand tracking runs locally.
 
-**[SKYDROP](https://github.com/parmesharazeez/skydrop)** · React, Three.js · [Play the game](https://parmesharazeez.github.io/skydrop/)
+**[SKYDROP](https://github.com/parmesharazeez/skydrop)** · React, Three.js
 
 Pilot a delivery drone across a city. Brake before releasing a package or it’ll drift past the landing pad. The [route test](https://github.com/parmesharazeez/skydrop/blob/main/tests/routes.test.js) flies all three missions using the same movement inputs as a player.
+
+[![Play SKYDROP in your browser — a drone delivers a parcel at sunset](./skydrop-flight.svg)](https://parmesharazeez.github.io/skydrop/)
 
 **[Verdant](https://github.com/parmesharazeez/UI-UX/tree/main/verdant)** · JavaScript, SVG · [Explore the field guide](https://parmesharazeez.github.io/UI-UX/verdant/)
 
