@@ -1,34 +1,27 @@
-# Parmeshar Azeez Singh Bawa
+![Parmeshar Azeez Singh Bawa — Creative developer and founder of Zyreon](./profile-header.svg)
 
-### Building web experiences. Exploring AI. Learning in public.
+I study computer science in India and build interactive websites, games and graphics tools. I started [Zyreon](https://zyreon-platform.vercel.app/) to help founders turn conversations about their work into stories they can share online.
 
-I build interactive web products at the overlap of software, design, marketing and AI — and ship them in the open.
+**[Portfolio](https://parmeshar.vercel.app/)** · [Portfolio source](https://github.com/parmesharazeez/parmeshar-portfolio) · [LinkedIn](https://www.linkedin.com/in/parmeshar/)
 
-[Portfolio](https://parmeshar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/parmeshar-azeez-singh-bawa-4b2ba1204) · [Play SKYDROP](https://parmesharazeez.github.io/skydrop/)
+## Interactive projects
 
-## Selected projects
+**[AFTERIMAGE](https://github.com/parmesharazeez/afterimage)** · WebGL 2, TypeScript, MediaPipe
 
-| Project | What I’m building | Explore |
-| --- | --- | --- |
-| **SKYDROP** | A 3D browser drone-delivery game built with React and Three.js. Pick up a package, fly through the city, and deliver before time runs out. | [Code](https://github.com/parmesharazeez/skydrop) · [Play](https://parmesharazeez.github.io/skydrop/) |
-| **Portfolio** | My personal website for projects, experiments, and the work behind them, built with Next.js and TypeScript. | [Code](https://github.com/parmesharazeez/parmeshar-portfolio) · [Visit](https://parmeshar.vercel.app/) |
-| **Zyreon** | Building a brand marketing and growth agency, with a TypeScript web platform. | [Code](https://github.com/parmesharazeez/zyreon-platform) · [Visit](https://zyreon-platform.vercel.app/) |
-| **WALLWAVE** | Architectural streetwear wall flags with switchable studio themes, kinetic motion and WhatsApp checkout. | [Code](https://github.com/parmesharazeez/wall-wave) · [Visit](https://wall-wave.vercel.app) |
-| **Verdant** | An interactive field guide to the green tree python — its gaze follows your cursor and scrolling moves it through the leaves. | [Code](https://github.com/parmesharazeez/UI-UX) · [Visit](https://parmesharazeez.github.io/UI-UX/verdant/) |
-| **DEEPAQ** | Atmospheric intelligence platform for PM2.5 monitoring and 1-hour-ahead machine-learning prediction. | [Code](https://github.com/parmesharazeez/deepaq) |
+Pinch and drag to open a window into the past on a live webcam feed. A [ring buffer on the GPU](https://github.com/parmesharazeez/afterimage/blob/main/src/engine/HistoryBuffer.ts) holds the last few seconds of video, and hand tracking runs locally.
 
-## Currently
+**[SKYDROP](https://github.com/parmesharazeez/skydrop)** · React, Three.js · [Play the game](https://parmesharazeez.github.io/skydrop/)
 
-- Building **Zyreon** — a brand marketing and growth agency — and **WALLWAVE**.
-- Strengthening foundations in **Python, C and data structures**.
-- Exploring **AI tools and full-stack web development** through practical projects.
+Pilot a delivery drone across a city. Brake before releasing a package or it’ll drift past the landing pad. The [route test](https://github.com/parmesharazeez/skydrop/blob/main/tests/routes.test.js) flies all three missions using the same movement inputs as a player.
 
-## Tools I work with
+**[Verdant](https://github.com/parmesharazeez/UI-UX/tree/main/verdant)** · JavaScript, SVG · [Explore the field guide](https://parmesharazeez.github.io/UI-UX/verdant/)
 
-**Web:** JavaScript · TypeScript · React · Next.js · Three.js
+A green tree python follows your cursor with its eyes. Scroll to watch it move through the canopy, or reverse direction to rewind the scene.
 
-**Learning:** Python · C · APIs · AI/ML fundamentals
+## More work
 
-## Let's build
-
-Interested in a web project, a hackathon, or a collaboration across tech and marketing? [Find me on LinkedIn](https://www.linkedin.com/in/parmeshar-azeez-singh-bawa-4b2ba1204).
+| Project | What I built |
+| --- | --- |
+| [Zyreon](https://github.com/parmesharazeez/zyreon-platform) | Our [agency site](https://zyreon-platform.vercel.app/), built with Next.js, TypeScript and Prisma. |
+| [WALLWAVE](https://github.com/parmesharazeez/wall-wave) | A [wall flag storefront](https://wall-wave.vercel.app/) with four visual themes and WhatsApp checkout. |
+| [DEEPAQ](https://github.com/parmesharazeez/deepaq) | A dashboard that compares PM₂.₅ readings in Chandigarh with one-hour forecasts from a random forest model. |
