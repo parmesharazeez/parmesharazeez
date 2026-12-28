@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="name description">
+  <title id="name">Parmeshar — Creative developer and founder of Zyreon</title>
+  <desc id="description">A sequence of overlapping blue, lilac and apricot rings traces a wave beside my name.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="0.35">
+      <stop stop-color="#0d1323"/>
+      <stop offset="1" stop-color="#101c3a"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#90aaff" opacity=".28"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="280" rx="18"/>
+    </clipPath>
+    <ellipse id="orbit" rx="91" ry="180"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#paper)"/>
+    <rect x="626" width="574" height="280" fill="url(#dots)"/>
+    <g fill="none" stroke-width="1.8">
+      <use xlink:href="#orbit" stroke="#3a68ff" transform="translate(799 198) rotate(-56)"/>
+      <use xlink:href="#orbit" stroke="#3d6dff" transform="translate(806 199) rotate(-54)"/>
+      <use xlink:href="#orbit" stroke="#4172ff" transform="translate(813 200) rotate(-51)"/>
+      <use xlink:href="#orbit" stroke="#4477ff" transform="translate(820 201) rotate(-49)"/>
+      <use xlink:href="#orbit" stroke="#477cff" transform="translate(826 201) rotate(-46)"/>
+      <use xlink:href="#orbit" stroke="#4b81ff" transform="translate(833 202) rotate(-44)"/>
+      <use xlink:href="#orbit" stroke="#4e86ff" transform="translate(840 202) rotate(-41)"/>
+      <use xlink:href="#orbit" stroke="#518bff" transform="translate(847 202) rotate(-39)"/>
+      <use xlink:href="#orbit" stroke="#5590ff" transform="translate(854 202) rotate(-37)"/>
+      <use xlink:href="#orbit" stroke="#5896ff" transform="translate(861 201) rotate(-34)"/>
+      <use xlink:href="#orbit" stroke="#5c9bff" transform="translate(868 200) rotate(-32)"/>
+      <use xlink:href="#orbit" stroke="#5fa0ff" transform="translate(874 199) rotate(-29)"/>
+      <use xlink:href="#orbit" stroke="#62a5ff" transform="translate(881 197) rotate(-27)"/>
+      <use xlink:href="#orbit" stroke="#66aaff" transform="translate(888 195) rotate(-24)"/>
+      <use xlink:href="#orbit" stroke="#69afff" transform="translate(895 193) rotate(-22)"/>
+      <use xlink:href="#orbit" stroke="#6cb4ff" transform="translate(902 190) rotate(-20)"/>
+      <use xlink:href="#orbit" stroke="#70b9ff" transform="translate(909 187) rotate(-17)"/>
+      <use xlink:href="#orbit" stroke="#73beff" transform="translate(916 183) rotate(-15)"/>
+      <use xlink:href="#orbit" stroke="#78bdff" transform="translate(923 179) rotate(-12)"/>
+      <use xlink:href="#orbit" stroke="#7dbbff" transform="translate(929 175) rotate(-10)"/>
+      <use xlink:href="#orbit" stroke="#82baff" transform="translate(936 171) rotate(-7)"/>
+      <use xlink:href="#orbit" stroke="#87b8ff" transform="translate(943 166) rotate(-5)"/>
+      <use xlink:href="#orbit" stroke="#8cb7ff" transform="translate(950 161) rotate(-3)"/>
+      <use xlink:href="#orbit" stroke="#91b5ff" transform="translate(957 156) rotate(0)"/>
+      <use xlink:href="#orbit" stroke="#96b4ff" transform="translate(964 151) rotate(2)"/>
+      <use xlink:href="#orbit" stroke="#9bb2ff" transform="translate(971 146) rotate(5)"/>
+      <use xlink:href="#orbit" stroke="#9fb1ff" transform="translate(977 140) rotate(7)"/>
+      <use xlink:href="#orbit" stroke="#a4afff" transform="translate(984 135) rotate(10)"/>
+      <use xlink:href="#orbit" stroke="#a9aeff" transform="translate(991 130) rotate(12)"/>
+      <use xlink:href="#orbit" stroke="#aeacff" transform="translate(998 125) rotate(15)"/>
+      <use xlink:href="#orbit" stroke="#b3abff" transform="translate(1005 120) rotate(17)"/>
+      <use xlink:href="#orbit" stroke="#b8a9ff" transform="translate(1012 115) rotate(19)"/>
+      <use xlink:href="#orbit" stroke="#bda8ff" transform="translate(1019 111) rotate(22)"/>
+      <use xlink:href="#orbit" stroke="#c2a6ff" transform="translate(1025 107) rotate(24)"/>
+      <use xlink:href="#orbit" stroke="#c7a5ff" transform="translate(1032 103) rotate(27)"/>
+      <use xlink:href="#orbit" stroke="#caa3f4" transform="translate(1039 99) rotate(29)"/>
+      <use xlink:href="#orbit" stroke="#cea2ea" transform="translate(1046 96) rotate(32)"/>
+      <use xlink:href="#orbit" stroke="#d1a0df" transform="translate(1053 93) rotate(34)"/>
+      <use xlink:href="#orbit" stroke="#d49fd4" transform="translate(1060 91) rotate(36)"/>
+      <use xlink:href="#orbit" stroke="#d79dca" transform="translate(1067 89) rotate(39)"/>
+      <use xlink:href="#orbit" stroke="#db9cbf" transform="translate(1074 87) rotate(41)"/>
+      <use xlink:href="#orbit" stroke="#de9ab4" transform="translate(1080 86) rotate(44)"/>
+      <use xlink:href="#orbit" stroke="#e199aa" transform="translate(1087 85) rotate(46)"/>
+      <use xlink:href="#orbit" stroke="#e5979f" transform="translate(1094 84) rotate(49)"/>
+      <use xlink:href="#orbit" stroke="#e89695" transform="translate(1101 84) rotate(51)"/>
+      <use xlink:href="#orbit" stroke="#eb948a" transform="translate(1108 84) rotate(53)"/>
+      <use xlink:href="#orbit" stroke="#ef937f" transform="translate(1115 84) rotate(56)"/>
+      <use xlink:href="#orbit" stroke="#f29175" transform="translate(1122 85) rotate(58)"/>
+      <use xlink:href="#orbit" stroke="#f5906a" transform="translate(1128 85) rotate(61)"/>
+      <use xlink:href="#orbit" stroke="#f88e5f" transform="translate(1135 86) rotate(63)"/>
+      <use xlink:href="#orbit" stroke="#fc8d55" transform="translate(1142 87) rotate(66)"/>
+      <use xlink:href="#orbit" stroke="#ff8b4a" transform="translate(1149 88) rotate(68)"/>
+    </g>
+    <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+      <text x="53" y="148" font-size="110" textLength="542" lengthAdjust="spacingAndGlyphs" font-weight="700" letter-spacing="-5" fill="#f8f8f6">Parmeshar<tspan fill="#ff985e">.</tspan></text>
+      <text x="60" y="212" font-size="32" textLength="552" lengthAdjust="spacingAndGlyphs" fill="#d6dff7">Creative developer <tspan fill="#8096cb"> / </tspan> Founder of Zyreon</text>
+    </g>
+  </g>
+</svg>
