@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 212" width="1200" height="212" role="img" aria-labelledby="title desc">
+  <title id="title">Play SKYDROP in the browser</title>
+  <desc id="desc">A delivery drone drops a parcel onto a rooftop at sunset.</desc>
+  <style>
+    /* A still scene is the default. The whole flight shares one clock. */
+    .ping { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .aircraft { animation: flight 7s linear infinite }
+      .parcel { animation: delivery 7s linear infinite }
+      .ping { animation: touchdown 7s ease-out infinite }
+      .rotor { animation: spin .19s ease-in-out infinite alternate }
+      .stars { animation: twinkle 3.5s ease-in-out infinite alternate }
+    }
+    @keyframes flight {
+      0%, 100% { transform: translate(-192px,10px) rotate(6deg); opacity: 1 }
+      16% { transform: translate(-48px,-10px) rotate(1deg) }
+      26% { transform: translate(3px,-3px) rotate(-5deg) }
+      33% { transform: translate(0,4px) rotate(0deg) }
+      42% { transform: translate(0,0) rotate(0deg) }
+      54% { transform: translate(0,-10px) rotate(0deg) }
+      63% { transform: translate(8px,-5px) rotate(3deg) }
+      73% { transform: translate(121px,11px) rotate(7deg) }
+      88% { transform: translate(499px,-22px) rotate(8deg); opacity: 1 }
+      88.1% { transform: translate(-364px,13px) rotate(4deg); opacity: 0 }
+      92% { transform: translate(-305px,16px) rotate(4deg); opacity: 0 }
+    }
+    @keyframes delivery {
+      0%, 100% { transform: translate(-192px,10px) rotate(6deg); opacity: 1 }
+      16% { transform: translate(-48px,-10px) rotate(1deg) }
+      26% { transform: translate(3px,-3px) rotate(-5deg) }
+      33% { transform: translate(0,4px) rotate(0deg) }
+      42% { transform: translateY(0); animation-timing-function: ease-in }
+      52% { transform: translateY(70px); animation-timing-function: ease-out }
+      54% { transform: translateY(65px); animation-timing-function: ease-in }
+      56%, 75% { transform: translateY(70px); opacity: 1 }
+      82%, 88% { transform: translateY(70px); opacity: 0 }
+      88.1% { transform: translate(-364px,13px) rotate(4deg); opacity: 0 }
+      92% { transform: translate(-305px,16px) rotate(4deg); opacity: 0 }
+    }
+    @keyframes touchdown {
+      0%, 51% { transform: scale(.45); opacity: 0 }
+      52% { transform: scale(.55); opacity: 1 }
+      68%, 100% { transform: scale(1.7); opacity: 0 }
+    }
+    @keyframes spin { from { transform: scaleX(.26) } to { transform: scaleX(1) } }
+    @keyframes twinkle { from { opacity: .25 } to { opacity: 1 } }
+  </style>
+  <defs>
+    <clipPath id="bounds"><rect width="1200" height="212" rx="16"/></clipPath>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#151b53"/><stop offset=".35" stop-color="#5949a6"/>
+      <stop offset=".64" stop-color="#ca71a2"/><stop offset=".88" stop-color="#ff997b"/>
+    </linearGradient>
+    <linearGradient id="left">
+      <stop stop-color="#0c1429"/><stop offset=".33" stop-color="#0c1429"/>
+      <stop offset=".58" stop-color="#0c1429" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff5c7"/><stop offset=".5" stop-color="#ffb76e"/><stop offset="1" stop-color="#ff6677"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff9154" stop-opacity=".66"/><stop offset="1" stop-color="#ff755d" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="stripes">
+      <path d="M820 20h250v80H820zM820 102h250v11H820zM820 116h250v9H820zM820 129h250v8H820zM820 142h250v7H820zM820 155h250v6H820z"/>
+    </clipPath>
+    <pattern id="windows" width="17" height="25" patternUnits="userSpaceOnUse">
+      <path fill="#9c9ae5" d="M1 2h4v3H1zM9 9h4v3H9zM9 16h4v3H9z" opacity=".5"/>
+      <path fill="#ffd2a7" d="M9 2h4v3H9zM1 16h4v3H1z" opacity=".85"/>
+    </pattern>
+    <path id="spark" d="M0 -6 1 -1 6 0 1 1 0 6 -1 1 -6 0 -1 -1Z" fill="#fff6db"/>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="212" fill="url(#dusk)"/>
+    <circle cx="948" cy="132" r="233" fill="url(#glow)"/>
+    <circle cx="948" cy="136" r="92" fill="url(#sun)" clip-path="url(#stripes)"/>
+    <g class="stars">
+      <use xlink:href="#spark" x="541" y="59"/><use xlink:href="#spark" x="702" y="29"/>
+      <use xlink:href="#spark" x="1023" y="42"/><use xlink:href="#spark" x="1190" y="29"/>
+    </g>
+    <path stroke="#fff1e6" stroke-width="2" stroke-linecap="round" d="M463 38h.1M583 81h.1M673 52h.1M620 16h.1M894 31h.1M983 25h.1M1170 43h.1M1088 19h.1"/>
+    <path fill="#ffc8ac" opacity=".44" d="M957 89l94 -3 22 2 -76 3zM821 115l91 -4 16 2 -68 3zM459 84l142 -7 16 4 -68 4z"/>
+    <path fill="#493978" opacity=".72" d="M352 212H352V138H395V124H427V132H462V94H482V114H498V130H542V88H555V118H575V139H590V114H618V123H648V95H667V106H680V148H711V125H732V149H750V124H769V146H813V149H833V136H865V145H888V117H897V146H938V120H955V143H970V154H996V116H1011V132H1080V100H1140V144H1190V98H1200V212Z"/>
+    <g fill="#282964">
+      <path d="M378 212V129h98V212Z"/><rect x="382" y="134" width="88" height="83" fill="url(#windows)"/>
+      <path d="M467 212V112h36V212Z"/><rect x="471" y="117" width="26" height="100" fill="url(#windows)"/>
+      <path d="M501 212V82h39V212Z"/><rect x="505" y="87" width="29" height="130" fill="url(#windows)"/>
+      <path d="M541 212V141h52V212Z"/><rect x="545" y="146" width="42" height="71" fill="url(#windows)"/>
+      <path d="M590 212V109h42V212Z"/><rect x="594" y="114" width="32" height="103" fill="url(#windows)"/>
+      <path d="M632 212V157h50V212Z"/><rect x="636" y="162" width="40" height="55" fill="url(#windows)"/>
+      <path d="M680 212V132h32V212Z"/><rect x="684" y="137" width="22" height="80" fill="url(#windows)"/>
+      <path d="M712 212V173h42V212Z"/><rect x="716" y="178" width="32" height="39" fill="url(#windows)"/>
+      <path d="M870 212V159h42V212Z"/><rect x="874" y="164" width="32" height="53" fill="url(#windows)"/>
+      <path d="M912 212V137h39V212Z"/><rect x="916" y="142" width="29" height="75" fill="url(#windows)"/>
+      <path d="M948 212V160h43V212Z"/><rect x="952" y="165" width="33" height="52" fill="url(#windows)"/>
+      <path d="M990 212V121h48V212Z"/><rect x="994" y="126" width="38" height="91" fill="url(#windows)"/>
+      <path d="M1038 212V76h34V212Z"/><rect x="1042" y="81" width="24" height="136" fill="url(#windows)"/>
+      <path d="M1068 212V98h35V212Z"/><rect x="1072" y="103" width="25" height="114" fill="url(#windows)"/>
+      <path d="M1101 212V48h50V212Z"/><rect x="1105" y="53" width="40" height="164" fill="url(#windows)"/>
+      <path d="M1142 212V103h38V212Z"/><rect x="1146" y="108" width="28" height="109" fill="url(#windows)"/>
+      <path d="M1177 212V65h35V212Z"/><rect x="1181" y="70" width="25" height="147" fill="url(#windows)"/>
+      <path d="M509 82V73h8V50h2v23h13v9M1043 76V64h8V48h2v16h10v12M1111 48V38h10V14h2v24h18v10"/>
+    </g>
+    <path fill="#101935" d="M360 212V149h92v18h35v-11h30v-32h29v73h25v-32h52v15h21v-29h38v47h46v-26h54v40zM854 212v-21h54v-25h23v17h58v-38h28v17h36V99h25v24h28v23h36v-16h66v82z"/>
+    <path fill="url(#windows)" d="M518 130h24v80h-24zM650 156h22v53h-22zM997 147h15v62h-15zM1058 108h14v98h-14zM1152 134h48v80h-48z"/>
+    <rect width="1200" height="212" fill="url(#left)"/>
+    <path d="M724 212v-36l26 -10h118l26 10v36z" fill="#0a142a"/>
+    <path d="M724 177h170M735 186h10m6 0h10m6 0h10m6 0h10m6 0h10m6 0h10m6 0h10m6 0h10m6 0h15" stroke="#5b78bb" stroke-width="3"/>
+    <ellipse cx="809" cy="170" rx="68" ry="7.5" stroke="#51f1d4" stroke-width="3" fill="#146a71"/>
+    <ellipse cx="809" cy="170" rx="43" ry="4.5" fill="#abfff1"/>
+    <g transform="translate(809 170)"><ellipse class="ping" rx="68" ry="8" stroke="#9bffe6" stroke-width="2" fill="none"/></g>
+    <!-- Drone coordinates are relative to its centre over the pad. -->
+    <g transform="translate(809 57)">
+      <g class="parcel">
+        <path fill="#ff9e42" stroke="#32273a" stroke-width="2" d="M-15 16H15V43H-15Z"/>
+        <path fill="#e7622a" d="M7 17h7v25H7Z"/>
+        <path fill="#ffda85" d="M-7 17h6v10l-3 -2 -3 2Z"/>
+        <path stroke="#583128" stroke-width="2" d="M-11 38h8"/>
+      </g>
+      <g class="aircraft">
+        <path d="M-63 -5L-12 5H12L63 -5" fill="none" stroke="#0a1736" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M-63 -8L-14 1H14L63 -8" fill="none" stroke="#bfd5ef" stroke-width="4"/>
+        <g fill="#182544" stroke="#121833" stroke-linejoin="round" stroke-width="2">
+          <rect x="-70" y="-17" width="16" height="16" rx="4"/>
+          <rect x="54" y="-17" width="16" height="16" rx="4"/>
+          <path fill="#f3f6fb" d="M-32 0l6 -9h52l6 9 -9 15h-46Z"/>
+          <path d="M-23 10H23L17 15H-17Z"/>
+        </g>
+        <path stroke="#ff8838" stroke-width="6" d="M-35 -1h19M16 -1h19M-71 -9h17M54 -9h17"/>
+        <circle r="9" cy="3" fill="#11213b"/><circle r="5" cy="3" fill="#3888b8"/><circle r="2.4" cx="-1" cy="2" fill="#b5f9ff"/>
+        <path d="M-24 9l-5 14h-8m61 -14 5 14h8" fill="none" stroke="#11213b" stroke-width="4" stroke-linecap="round"/>
+        <g fill="#defaff">
+          <g transform="translate(-62 -18)"><ellipse rx="30" ry="2" opacity=".36"/><ellipse class="rotor" rx="30" ry="2"/></g>
+          <g transform="translate(62 -18)"><ellipse rx="30" ry="2" opacity=".36"/><ellipse class="rotor" rx="30" ry="2"/></g>
+        </g>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+      <path fill="#ff985e" d="M55 40l22 12 -22 12Z"/>
+      <text x="92" y="60" font-size="22" textLength="265" lengthAdjust="spacingAndGlyphs" letter-spacing="3" font-weight="700" fill="#ffd3ad">PLAY IN BROWSER</text>
+      <text x="46" y="149" font-size="84" textLength="416" lengthAdjust="spacingAndGlyphs" font-style="italic" font-weight="900" letter-spacing="-5" fill="#f8fafc">SKYDROP</text>
+    </g>
+  </g>
+</svg>
