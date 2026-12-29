@@ -8,7 +8,7 @@ I study computer science in India and build interactive websites, games and grap
 
 <a href="https://github.com/parmesharazeez/afterimage"><img src="./lettering.svg#afterimage" alt="AFTERIMAGE" width="162" align="middle"></a> &nbsp; `WebGL 2` `TypeScript` `MediaPipe`
 
-Pinch and drag to open a window into the past on a live webcam feed. A [ring buffer on the GPU](https://github.com/parmesharazeez/afterimage/blob/main/src/engine/HistoryBuffer.ts) holds the last few seconds of video, and hand tracking runs locally.
+Pinch and drag to open a window into the past on a live webcam feed. A [ring buffer on the GPU](https://github.com/parmesharazeez/afterimage/blob/main/src/engine/HistoryBuffer.ts) holds the last few seconds of video, and hand tracking runs locally. I created this as an independent Zyreon experiment.
 
 <a href="https://github.com/parmesharazeez/skydrop"><img src="./lettering.svg#skydrop" alt="SKYDROP" width="162" align="middle"></a> &nbsp; `React` `Three.js`
 
@@ -28,7 +28,7 @@ Our [agency site](https://zyreon-platform.vercel.app/) brings together the work,
 
 <a href="https://github.com/parmesharazeez/wall-wave"><img src="./lettering.svg#wallwave" alt="WALLWAVE" width="162" align="middle"></a> &nbsp; `HTML` `CSS` `JavaScript`
 
-A [wall flag storefront](https://wall-wave.vercel.app/) with four visual themes, animated product reveals and WhatsApp checkout.
+A [wall flag storefront](https://wall-wave.vercel.app/) with four visual themes, animated product reveals and WhatsApp checkout. I built and marketed the drop; all 52 units sold out.
 
 <a href="https://github.com/parmesharazeez/deepaq"><img src="./lettering.svg#deepaq" alt="DEEPAQ" width="162" align="middle"></a> &nbsp; `TypeScript` `Machine learning`
 
